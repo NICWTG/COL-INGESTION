@@ -81,7 +81,7 @@ Before production, regardless of platform:
 | # | Fix | Addresses |
 |---|---|---|
 | 1 | Delete the six placeholder topics, or rebuild each as a real flow (for example, *Change a purchase order* routes to the IS amendment mailbox, Facilities/Workspace mailboxes, or amendment assembly) | 1 |
-| 2 | Add *Vendor Code* and *Goods Receipt* to the list and map them; remove the fixed activity code; point the cost centre description at the Decision Framework | 2 |
+| 2 | Add *Vendor Code* and *Goods Receipt* to the list and map them; keep activity code 999999 but describe it as a fixed default, not a validated combination; cost centre from the Decision Framework, approver from the Thresholds file (see `plan.md` D1, D2) | 2 |
 | 3 | Fix the contract review flow so the second send only runs on the "has file" branch; add failure handling that returns a result to the agent | 3 |
 | 4 | Keep one Facilities email path and one file-handling order: save file → create item or email; align every tool description with the instructions | 4 |
 | 5 | Turn on "ask for confirmation" for *Create item* and every send tool | 5 |
